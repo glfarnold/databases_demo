@@ -23,8 +23,8 @@ if __name__ == "__main__":
 
     # Simulate concurrent clients inserting and querying
     threads = [
-        threading.Thread(target=client_insert, args=(1, "Frank", "frank@example.com")),
-        threading.Thread(target=client_insert, args=(2, "Grace", "grace@example.com")),
+        threading.Thread(target=client_insert, args=(1, "Friedrich", "friedrich@example.com")),
+        threading.Thread(target=client_insert, args=(2, "Leah", "leah@example.com")),
         threading.Thread(target=client_query, args=(3,)),
     ]
     for t in threads:

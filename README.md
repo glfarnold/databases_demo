@@ -16,10 +16,10 @@ sudo -u postgres psql
 ```
  
 ```sql
-CREATE USER myuser WITH PASSWORD 'mypassword';
-CREATE DATABASE mydb OWNER myuser;
-GRANT ALL PRIVILEGES ON DATABASE mydb TO myuser;
-GRANT ALL ON SCHEMA public TO myuser;
+CREATE USER <USERNAME> WITH PASSWORD '<PASSWORD>';
+CREATE DATABASE mydb OWNER <USERNAME>;
+GRANT ALL PRIVILEGES ON DATABASE mydb TO <USERNAME>;
+GRANT ALL ON SCHEMA public TO <USERNAME>;
 \q
 ```
  
@@ -42,10 +42,7 @@ cp .env.example .env
 ```
  
 ```
-DB_HOST=localhost
-DB_NAME=mydb
-DB_USER=myuser
-DB_PASSWORD=mypassword
+Fill in your local PostgreSQL credentials — see .env.example for the required fields.
 ```
  
 ### 5. Create the database tables
